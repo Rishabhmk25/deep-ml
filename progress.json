@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:05:42.876Z",
+  "generated_at": "2027-01-01T14:42:16.390Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -194,6 +194,19 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-31T10:05:41.806Z",
       "last_pushed_at": "2026-12-31T10:05:41.806Z"
+    },
+    "problem:3": {
+      "kind": "problem",
+      "id": "3",
+      "title": "Reshape Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3",
+      "path": "problems/0003-reshape-matrix",
+      "first_solved_at": "2027-01-01T14:42:15.467Z",
+      "last_pushed_at": "2027-01-01T14:42:15.467Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
